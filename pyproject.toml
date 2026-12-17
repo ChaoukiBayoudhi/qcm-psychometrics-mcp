@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qcm-psychometrics-mcp"
+version = "0.1.0"
+description = "Psychometric Distractor & Misconception Engine MCP Server: enforces misconception-mapped distractors, length/grammar symmetry, blind-solver test-wiseness audits, answer-key balance, and LaTeX AMC / Moodle XML / QTI exports."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.2.0"]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+qcm-psychometrics-cli = "qcm_psychometrics_mcp.cli:main"
+qcm-psychometrics-mcp = "qcm_psychometrics_mcp.server:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

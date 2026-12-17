@@ -1,0 +1,13 @@
+---
+description: When to call the qcm-psychometrics-mcp MCP tool vs editing files directly
+globs:
+alwaysApply: false
+---
+
+# qcm-psychometrics-mcp
+
+Use the `qcm-psychometrics-mcp` MCP / CLI for **deterministic verification** (numbers, schedules,
+psychometrics, graphs). Do **not** invent scores, conflicts, or kappa values in prose.
+
+Prefer `python3 -m qcm_psychometrics_mcp.server` (MCP) or the package CLI with JSON in → JSON out.
+Edit course files directly only for authoring; then re-run this tool to verify.

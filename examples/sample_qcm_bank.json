@@ -1,0 +1,69 @@
+{
+  "items": [
+    {
+      "id": "Q01",
+      "topic": "gradient-descent",
+      "bloom_level": "analyze",
+      "stem": "When the learning rate is set far above the stable curvature threshold, how does gradient descent behave?",
+      "explanation": "Overshooting causes oscillating updates whose magnitude diverges away from the minimum.",
+      "choices": [
+        {
+          "key": "A",
+          "text": "Updates converge linearly toward the global minimum.",
+          "is_correct": false,
+          "misconception_id": "M-LR-MONOTONIC",
+          "diagnosis": "Assumes larger step sizes speed up convergence without instability."
+        },
+        {
+          "key": "B",
+          "text": "Updates overshoot and diverge across the valley.",
+          "is_correct": true
+        },
+        {
+          "key": "C",
+          "text": "Updates halt immediately at the saddle point.",
+          "is_correct": false,
+          "misconception_id": "M-LR-ZERO-GRAD",
+          "diagnosis": "Confuses high learning rate with zero gradient stopping."
+        },
+        {
+          "key": "D",
+          "text": "Updates ignore the sign of the gradient.",
+          "is_correct": false,
+          "misconception_id": "M-LR-SIGN-CONFUSION",
+          "diagnosis": "Confuses step-size scaling with sign reversal."
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "topic": "sql-security",
+      "bloom_level": "understand",
+      "stem": "Why do parameterized SQL queries prevent SQL injection?",
+      "choices": [
+        {
+          "key": "A",
+          "text": "They always encrypt the database table.",
+          "is_correct": false,
+          "misconception_id": "M-SQL-ENC",
+          "diagnosis": "Confuses query binding with encryption at rest."
+        },
+        {
+          "key": "B",
+          "text": "They typically separate SQL structure from untrusted input parameters so the database engine treats inputs strictly as data values rather than executable syntax",
+          "is_correct": true
+        },
+        {
+          "key": "C",
+          "text": "They never allow SELECT statements.",
+          "is_correct": false
+        },
+        {
+          "key": "D",
+          "text": "All of the above",
+          "is_correct": false
+        }
+      ]
+    }
+  ]
+}

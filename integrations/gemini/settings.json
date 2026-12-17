@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "qcm-psychometrics-mcp": {
+      "command": "python3",
+      "args": [
+        "-m",
+        "qcm_psychometrics_mcp.server"
+      ]
+    }
+  }
+}
